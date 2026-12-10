@@ -3,7 +3,7 @@
  "package": "bosskamagic",
  "version": "1.0.0",
  "title": "مكتبة bosskamagic للغة APL",
- "description": "مكتبة bosskamagic للغة APL. كلمات عربية للغة APL تلف حزمة bosskamagic.",
+ "description": "خوارزميات ذكاء اصطناعي بأسماء عربية: خوارزميات جينية لمشكلة المسافر والوزراء الثمانية، ومنطق القضايا.",
  "entry": "bosskamagic_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
